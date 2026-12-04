@@ -1,13 +1,17 @@
-ANWAR UL HASSAN — RESPONSIVE LIGHT PORTFOLIO
+ANWAR UL HASSAN — RESPONSIVE LIGHT PORTFOLIO (video fix)
 
 Files:
-- index.html: Existing portfolio redesigned with the supplied light white/mint/emerald/navy visual direction.
-- assets/character-intro.mp4: Your uploaded animated character video.
-- assets/theme-reference.webp: Supplied theme reference.
+- index.html
+- assets/character-intro.mp4  (H.264 + AAC, 10 s)
+- assets/poster.jpg           (preview frame shown before play)
+- assets/theme-reference.webp
 
-Responsive styling covers desktop, tablet and mobile screens. The hero stacks on smaller screens, text and media scale fluidly, and navigation can scroll horizontally on narrow screens.
+What was fixed:
+- Removed hover-to-play / mouse-leave-pause logic that fought with tap and click.
+- Removed the extra click handler that double-toggled playback with the native controls.
+- Tap or click the play button, the video, or "Watch intro" to play. Sound is on by default; the speaker button mutes it.
+- If the browser blocks sound, the video falls back to muted playback instead of failing.
+- Added a poster image, preload and an on-page error message if the file is missing.
 
-Video note: The supplied MP4 has its own visible mint/green background; it is not a transparent-alpha video. It is integrated into the hero media panel with native controls.
-
-GitHub Pages:
-Upload index.html and the entire assets folder to the root of your existing GitHub Pages repository, then commit and push.
+GitHub Pages: upload index.html and the whole assets folder to the repo root, commit and push.
+Open the site through the https:// link, not from a phone's file manager.
